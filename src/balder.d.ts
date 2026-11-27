@@ -704,6 +704,22 @@
  /**
   * BalderJS
   *
+  * Returns `true` if `n` is a pentagonal number, otherwise `false`.
+  * @example
+  * output(isPentagonal(12))      // true
+  */
+ declare function isPentagonal(n: number): boolean;
+ /**
+  * BalderJS
+  *
+  * Returns `true` if `n` is a hexagonal number, otherwise `false`.
+  * @example
+  * output(isHexagonal(15))      // true
+  */
+ declare function isHexagonal(n: number): boolean;
+ /**
+  * BalderJS
+  *
   * Returns `true` if `n` is a prime number, otherwise `false`.
   * @example
   * output(isPrime(7))      // true

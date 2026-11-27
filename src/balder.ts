@@ -1698,6 +1698,32 @@ function triangleNum(n: number): number {
 /**
  * BalderJS
  *
+ * Returns `true` if `n` is a pentagonal number, otherwise `false`.
+ * @example
+ * output(isPentagonal(12))      // true
+ */
+function isPentagonal(n: number): boolean {
+  if (!Number.isSafeInteger(n) || n < 1) return false;
+  const index = Math.round((1 + Math.sqrt(1 + 24 * n)) / 6);
+  return (index * (3 * index - 1)) / 2 === n;
+}
+
+/**
+ * BalderJS
+ *
+ * Returns `true` if `n` is a hexagonal number, otherwise `false`.
+ * @example
+ * output(isHexagonal(15))      // true
+ */
+function isHexagonal(n: number): boolean {
+  if (!Number.isSafeInteger(n) || n < 1) return false;
+  const index = Math.round((1 + Math.sqrt(1 + 8 * n)) / 4);
+  return index * (2 * index - 1) === n;
+}
+
+/**
+ * BalderJS
+ *
  * Returns `true` if `n` is a prime number, otherwise `false`.
  * @example
  * output(isPrime(7))      // true
